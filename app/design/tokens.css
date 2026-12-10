@@ -1,0 +1,116 @@
+@font-face{font-family:"Hanken Grotesk";src:url("./fonts/HankenGrotesk-latin.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+2000-206F, U+20AC, U+2122, U+2190-2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Hanken Grotesk";src:url("./fonts/HankenGrotesk-latin-ext.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+100-130, U+132-151, U+154-2BA, U+2BD-2C5, U+2C7-2CC, U+1E00-1E9F, U+1EF2-1EFF, U+20A0-20AB, U+20AD-20C0}
+@font-face{font-family:"Geist Mono";src:url("./fonts/GeistMono-latin.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+2000-206F, U+20AC, U+2122, U+2190-2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Geist Mono";src:url("./fonts/GeistMono-latin-ext.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+100-130, U+132-151, U+154-2BA, U+2BD-2C5, U+2C7-2CC, U+1E00-1E9F, U+1EF2-1EFF, U+20A0-20AB, U+20AD-20C0}
+:root, [data-theme="light"] {
+  color-scheme: light;
+  --grey-0: #ffffff;
+  --grey-50: #f5f5f5;
+  --grey-100: #ebebeb;
+  --grey-200: #dcdcdc;
+  --grey-300: #c4c4c4;
+  --grey-400: #a3a3a3;
+  --grey-500: #757575;
+  --grey-600: #595959;
+  --grey-700: #404040;
+  --grey-800: #2a2a2a;
+  --grey-900: #171717;
+  --grey-1000: #000000;
+  --surface: var(--grey-0);
+  --surface-sunk: var(--grey-50);
+  --ink: var(--grey-1000);
+  --ink-secondary: var(--grey-600);
+  --line: var(--grey-300);
+  --line-control: var(--grey-500);
+  --fill: var(--grey-1000);
+  --on-fill: var(--grey-0);
+  --fill-hover: var(--grey-800);
+  --fill-active: var(--grey-700);
+  --fill-disabled: var(--grey-100);
+  --on-disabled: var(--grey-500);
+  --focus: var(--grey-1000);
+  --scrim: #000000b8;
+  --product-ink: #16181d;
+  --product-muted: #5b6270;
+  --product-canvas: #ffffff;
+  --product-panel: #f4f5f7;
+  --product-line: #dfe2e7;
+  --product-blue: #1f5fd6;
+  --product-blue-soft: #e4edfc;
+  --product-green: #17694a;
+  --product-green-soft: #dff2e8;
+  --product-red: #b42318;
+  --product-red-soft: #fce8e6;
+  --edge: inset 0 0 0 1px #000000;
+  --edge-strong: inset 0 0 0 2px #000000;
+  --focus-ring: 0 0 0 3px #ffffff, 0 0 0 5px #000000;
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --surface: var(--grey-1000);
+  --surface-sunk: var(--grey-900);
+  --ink: var(--grey-0);
+  --ink-secondary: var(--grey-400);
+  --line: var(--grey-700);
+  --line-control: var(--grey-500);
+  --fill: var(--grey-0);
+  --on-fill: var(--grey-1000);
+  --fill-hover: var(--grey-200);
+  --fill-active: var(--grey-300);
+  --fill-disabled: var(--grey-800);
+  --on-disabled: var(--grey-500);
+  --focus: var(--grey-0);
+  --scrim: #000000cc;
+  --edge: inset 0 0 0 1px #ffffff;
+  --edge-strong: inset 0 0 0 2px #ffffff;
+  --focus-ring: 0 0 0 3px #000000, 0 0 0 5px #ffffff;
+}
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 120px;
+  --space-11: 216px;
+  --radius-0: 0px;
+  --radius-product: 6px;
+  --radius-device: 36px;
+  --radius-round: 50%;
+  --lap-tag: 4px;
+  --lap-control: 8px;
+  --lap-sheet: 40px;
+  --lap-section: 72px;
+  --columns: 12;
+  --gutter: 24px;
+  --margin: 48px;
+  --page-max: 1440px;
+  --bp-md: 720px;
+  --bp-lg: 1080px;
+  --control-height: 48px;
+  --target-min: 44px;
+  --duration-press: 80ms;
+  --duration-seat: 180ms;
+  --duration-sheet: 240ms;
+  --ease-seat: cubic-bezier(0.2, 0, 0, 1);
+  --font-display: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --font-text: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, Menlo, monospace;
+}
+.display-1 { font-family: var(--font-display); font-size: 112px; line-height: 0.96; font-weight: 600; letter-spacing: -0.042em; }
+.display-2 { font-family: var(--font-display); font-size: 68px; line-height: 1; font-weight: 600; letter-spacing: -0.036em; }
+.display-3 { font-family: var(--font-display); font-size: 40px; line-height: 1.08; font-weight: 600; letter-spacing: -0.028em; }
+.heading-1 { font-family: var(--font-display); font-size: 28px; line-height: 1.15; font-weight: 600; letter-spacing: -0.022em; }
+.heading-2 { font-family: var(--font-display); font-size: 20px; line-height: 1.25; font-weight: 600; letter-spacing: -0.014em; }
+.heading-3 { font-family: var(--font-display); font-size: 17px; line-height: 1.35; font-weight: 600; letter-spacing: -0.008em; }
+.lead { font-family: var(--font-text); font-size: 19px; line-height: 1.45; font-weight: 400; letter-spacing: -0.006em; }
+.body { font-family: var(--font-text); font-size: 16px; line-height: 1.55; font-weight: 400; letter-spacing: 0; }
+.body-sm { font-family: var(--font-text); font-size: 14px; line-height: 1.5; font-weight: 400; letter-spacing: 0; }
+.label { font-family: var(--font-text); font-size: 15px; line-height: 1.25; font-weight: 600; letter-spacing: 0; }
+.caption { font-family: var(--font-text); font-size: 12px; line-height: 1.45; font-weight: 400; letter-spacing: 0; }
+.spec { font-family: var(--font-mono); font-size: 12px; line-height: 1.4; font-weight: 400; letter-spacing: 0; }
+.spec-sm { font-family: var(--font-mono); font-size: 12px; line-height: 1.35; font-weight: 500; letter-spacing: 0; }
