@@ -628,15 +628,15 @@ export default function Page() {
             <div className="k">Price</div>
             <div className="main" style={{ "--i": "0" } as React.CSSProperties}>
               <span className="m">Price</span>
-              <span className="price">From USD</span> <span className="lx-tbc">[TO CONFIRM]</span>
+              Quoted to your project
             </div>
             <div className="" style={{ "--i": "1" } as React.CSSProperties}>
               <span className="m">Price</span>
-              <span className="price">USD</span> <span className="lx-tbc">[TO CONFIRM]</span> a month
+              Agreed monthly, based on the work
             </div>
             <div className="" style={{ "--i": "2" } as React.CSSProperties}>
               <span className="m">Price</span>
-              <span className="price">From USD</span> <span className="lx-tbc">[TO CONFIRM]</span>
+              Quoted to your project
             </div>
           </div>
         </div>

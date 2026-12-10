@@ -173,27 +173,12 @@ export default function ContactForm() {
         </div>
       </div>
       <div className="lx-field">
-        <label htmlFor="cb">Budget, USD</label>
+        <label htmlFor="cb">Budget, USD (optional)</label>
         <span className="lx-hint">
-          Ranges <span className="lx-tbc">[TO CONFIRM]</span>. A rough answer helps us suggest the right size.
+          We have no fixed prices. A rough number, if you have one, helps us suggest the right size.
         </span>
-        <div className="lx-control lx-control--select">
-          <select id="cb">
-            <option>Choose a range</option>
-            <option>Not sure yet</option>
-          </select>
-          <svg
-            className="lx-icon"
-            width="20"
-            height="20"
-            viewBox="0 0 20 20"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.5"
-            aria-hidden="true"
-          >
-            <path d="M4.5 7.5 10 13 15.5 7.5" />
-          </svg>
+        <div className="lx-control ">
+          <input id="cb" inputMode="numeric" />
         </div>
       </div>
       <div className="send">

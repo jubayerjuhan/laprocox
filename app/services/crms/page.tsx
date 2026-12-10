@@ -278,8 +278,8 @@ export default function Page() {
               </tbody>
             </table>
             <p className="caption lx-2nd" style={{ marginTop: "14px" }}>
-              A typical starting list. Yours is agreed in the scope, and may be shorter. Starting price: USD{" "}
-              <span className="lx-tbc">[TO CONFIRM]</span>
+              A typical starting list. Yours is agreed in the scope, and may be shorter. The price depends on what you
+              need.
             </p>
           </div>
         </div>

@@ -1222,15 +1222,15 @@ export default function Page() {
             <div className="k">Price</div>
             <div className="main" style={{ "--i": "0" } as React.CSSProperties}>
               <span className="m">Price</span>
-              <span className="price">From USD</span> <span className="lx-tbc">[TO CONFIRM]</span>
+              Quoted to your project
             </div>
             <div className="" style={{ "--i": "1" } as React.CSSProperties}>
               <span className="m">Price</span>
-              <span className="price">USD</span> <span className="lx-tbc">[TO CONFIRM]</span> a month
+              Agreed monthly, based on the work
             </div>
             <div className="" style={{ "--i": "2" } as React.CSSProperties}>
               <span className="m">Price</span>
-              <span className="price">From USD</span> <span className="lx-tbc">[TO CONFIRM]</span>
+              Quoted to your project
             </div>
           </div>
           <div className="f">
@@ -1249,7 +1249,9 @@ export default function Page() {
                 <path d="M3 10H16.5M11 4.5 16.5 10 11 15.5" />
               </svg>
             </Link>
-            <p className="caption lx-2nd">Quotes in USD. Tax is listed separately.</p>
+            <p className="caption lx-2nd">
+              There is no price list. Every quote is based on what you need. Tax is listed separately.
+            </p>
           </div>
         </div>
       </section>
