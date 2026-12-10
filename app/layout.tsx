@@ -1,23 +1,29 @@
 import type { Metadata } from "next";
-import { Archivo } from "next/font/google";
+import "./design/tokens.css";
+import "./design/bundle.css";
 import "./globals.css";
-
-const archivo = Archivo({
-  variable: "--font-archivo",
-  subsets: ["latin"],
-  weight: ["400", "600", "800"],
-});
+import Header from "./_components/Header";
+import Footer from "./_components/Footer";
 
 export const metadata: Metadata = {
-  title: "Laprocox — Custom software, built from scratch",
+  title: {
+    default: "Laprocox — Custom software, built from scratch",
+    template: "%s | Laprocox",
+  },
   description:
     "Laprocox designs and engineers custom websites, mobile apps, CRMs and SaaS platforms end to end. One team, from the first whiteboard to the release that ships.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${archivo.variable} antialiased`}>
-      <body>{children}</body>
+    <html lang="en">
+      <body className="lx">
+        <div className="pg" data-theme="light">
+          <Header />
+          <main>{children}</main>
+          <Footer />
+        </div>
+      </body>
     </html>
   );
 }
