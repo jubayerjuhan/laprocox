@@ -37,7 +37,7 @@ export default function Page() {
       </section>
       <section className="wk">
         <div className="lx-grid">
-          <Link className="lx-case a" href="/work/dispatch-board" style={{}}>
+          <div className="lx-case lx-case--static a">
             <div className="lx-sheet lx-sheet--sunk lx-case__fig" style={{ height: "536px" }}>
               <span className="lx-seated lx-ic">
                 <svg
@@ -209,15 +209,14 @@ export default function Page() {
               </svg>
               <p>Field engineers, jobs and parts on one screen, for a heating company’s office.</p>
             </div>
-          </Link>
+          </div>
           <div className="b">
             <p className="spec">3.1</p>
             <p className="lx-2nd" style={{ marginTop: "12px", maxWidth: "26ch" }}>
-              Sample build. The client’s name and results go here once they have approved them.{" "}
-              <span className="lx-tbc">[TO CONFIRM]</span>
+              Sample build. The client’s name and results go here once they have approved them.
             </p>
           </div>
-          <Link className="lx-case c" href="/work/dispatch-board" style={{}}>
+          <div className="lx-case lx-case--static c">
             <div className="lx-sheet lx-sheet--sunk lx-case__fig" style={{ height: "724px" }}>
               <span className="lx-seated lx-ic">
                 <svg
@@ -356,7 +355,7 @@ export default function Page() {
               </svg>
               <p>Deliver, count, sign, next stop. Works without a signal.</p>
             </div>
-          </Link>
+          </div>
           <div className="d">
             <div className="lx-sheet">
               <span className="lx-seated">Next</span>
@@ -381,7 +380,7 @@ export default function Page() {
               </Link>
             </div>
           </div>
-          <Link className="lx-case e" href="/work/dispatch-board" style={{}}>
+          <div className="lx-case lx-case--static e">
             <div className="lx-sheet lx-sheet--sunk lx-case__fig" style={{ height: "576px" }}>
               <span className="lx-seated lx-ic">
                 <svg
@@ -484,7 +483,7 @@ export default function Page() {
               </svg>
               <p>The next boat is the headline. Everything else comes second.</p>
             </div>
-          </Link>
+          </div>
         </div>
       </section>
       <section

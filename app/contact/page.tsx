@@ -26,8 +26,7 @@ export default function Page() {
               <li>
                 <span className="lx-ref">3</span>
                 <span>
-                  We talk for 30 minutes <span className="lx-tbc">[TO CONFIRM]</span>, then send a scope and a price. Or
-                  we tell you who would suit you better.
+                  We talk for 30 minutes, then send a scope and a price. Or we tell you who would suit you better.
                 </span>
               </li>
             </ol>
@@ -48,8 +47,7 @@ export default function Page() {
                 </svg>
                 <a className="lx-link" href="#">
                   hello@laprocox.com
-                </a>{" "}
-                <span className="lx-tbc">[TO CONFIRM]</span>
+                </a>
               </p>
               <p className="body-sm lx-2nd" style={{ marginTop: "6px" }}>
                 বাংলায় লিখতে পারেন। You can write to us in Bangla.

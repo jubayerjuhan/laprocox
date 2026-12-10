@@ -197,9 +197,7 @@ export default function ContactForm() {
             <path d="M3 10H16.5M11 4.5 16.5 10 11 15.5" />
           </svg>
         </button>
-        <p className="body-sm lx-2nd">
-          A person replies within <span className="lx-tbc">[TO CONFIRM]</span>. No newsletter.
-        </p>
+        <p className="body-sm lx-2nd">A person replies to every brief. No newsletter.</p>
       </div>
     </form>
   );

@@ -36,9 +36,7 @@ export default function Page() {
                 }}
               >
                 <span className="lx-ref">2</span>
-                <span>
-                  You get our questions back in writing within <span className="lx-tbc">[TO CONFIRM]</span>.
-                </span>
+                <span>You get our questions back in writing.</span>
               </li>
               <li
                 className="lx-2nd"
@@ -86,8 +84,7 @@ export default function Page() {
               <path d="M3.5 10.5 8 15 16.5 5.5" />
             </svg>
             <div>
-              <b>Brief sent</b>To hello@laprocox.com <span className="lx-tbc">[TO CONFIRM]</span>. A copy is on its way
-              to your inbox.
+              <b>Brief sent</b>To hello@laprocox.com. A copy is on its way to your inbox.
             </div>
             <button className="lx-x" aria-label="Dismiss">
               <svg

@@ -615,15 +615,15 @@ export default function Page() {
             </div>
             <div className="main" style={{ "--i": "0" } as React.CSSProperties}>
               <span className="m">Length</span>
-              <span className="lx-tbc">[TO CONFIRM]</span>
+              Agreed in writing before we start
             </div>
             <div className="" style={{ "--i": "1" } as React.CSSProperties}>
               <span className="m">Length</span>
-              <span className="lx-tbc">[TO CONFIRM]</span>
+              Month to month
             </div>
             <div className="" style={{ "--i": "2" } as React.CSSProperties}>
               <span className="m">Length</span>
-              <span className="lx-tbc">[TO CONFIRM]</span>
+              Report first, then agreed timeline
             </div>
             <div className="k">Price</div>
             <div className="main" style={{ "--i": "0" } as React.CSSProperties}>
@@ -688,9 +688,7 @@ export default function Page() {
               >
                 <path d="M4.5 4.5 15.5 15.5M15.5 4.5 4.5 15.5" />
               </svg>
-              <span>
-                You need people sitting in your office every day <span className="lx-tbc">[TO CONFIRM]</span>.
-              </span>
+              <span>You need people sitting in your office every day. We work remotely.</span>
             </li>
             <li>
               <svg
@@ -755,8 +753,7 @@ export default function Page() {
               </summary>
               <div className="lx-answer">
                 You do, once the invoice for that stage is paid. The repository, hosting and domain sit in accounts
-                under your name from the first week, so there is nothing to hand over at the end.{" "}
-                <span className="lx-tbc">[TO CONFIRM]</span>
+                under your name from the first week, so there is nothing to hand over at the end.
               </div>
             </details>
             <details>
@@ -800,8 +797,7 @@ export default function Page() {
               </summary>
               <div className="lx-answer">
                 We are in Dhaka, UTC+6. Most of the work happens in writing: a shared board, a build you can open any
-                time, and one call a week at an hour that suits you. Guaranteed overlap hours:{" "}
-                <span className="lx-tbc">[TO CONFIRM]</span>
+                time, and one call a week at an hour that suits you.
               </div>
             </details>
             <details>
@@ -844,9 +840,8 @@ export default function Page() {
                 </svg>
               </summary>
               <div className="lx-answer">
-                We fix defects in what we built at no charge for an agreed period{" "}
-                <span className="lx-tbc">[TO CONFIRM]</span>. After that you can keep us on monthly, or take the
-                repository to any other team. It is documented for that.
+                We fix defects in what we built at no charge for 30 days. After that you can keep us on monthly, or take
+                the repository to any other team. It is documented for that.
               </div>
             </details>
           </div>

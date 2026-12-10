@@ -40,8 +40,7 @@ export default function Footer() {
                   <path d="M2.75 4.75H17.25V15.25H2.75ZM2.75 5 10 11.5 17.25 5" />
                 </svg>
                 <span>hello@laprocox.com</span>
-              </span>{" "}
-              <span className="lx-tbc">[TO CONFIRM]</span>
+              </span>
             </dd>
           </div>
           <div>
@@ -55,12 +54,6 @@ export default function Footer() {
           <div>
             <dt>Quotes in</dt>
             <dd>USD</dd>
-          </div>
-          <div>
-            <dt>Registered as</dt>
-            <dd>
-              <span className="lx-tbc">[TO CONFIRM]</span>
-            </dd>
           </div>
         </dl>
         <div className="lx-footer__legal">

@@ -682,7 +682,7 @@ export default function Page() {
               </svg>
             </Link>
           </div>
-          <Link className="lx-case w1" href="/work/dispatch-board" style={{}}>
+          <div className="lx-case lx-case--static w1">
             <div className="lx-sheet lx-sheet--sunk lx-case__fig" style={{ height: "536px" }}>
               <span className="lx-seated lx-ic">
                 <svg
@@ -854,12 +854,12 @@ export default function Page() {
               </svg>
               <p>Field engineers, jobs and parts on one screen, for a heating company’s office.</p>
             </div>
-          </Link>
+          </div>
           <p className="lx-note w1m">
             Screens here are demonstration builds with sample data. Client names and results are added once each client
             has approved them.
           </p>
-          <Link className="lx-case w2" href="/work/dispatch-board" style={{}}>
+          <div className="lx-case lx-case--static w2">
             <div className="lx-sheet lx-sheet--sunk lx-case__fig" style={{ height: "724px" }}>
               <span className="lx-seated lx-ic">
                 <svg
@@ -998,8 +998,8 @@ export default function Page() {
               </svg>
               <p>Deliver, count, sign, next stop. Works without a signal.</p>
             </div>
-          </Link>
-          <Link className="lx-case w3" href="/work/dispatch-board" style={{}}>
+          </div>
+          <div className="lx-case lx-case--static w3">
             <div className="lx-sheet lx-sheet--sunk lx-case__fig" style={{ height: "576px" }}>
               <span className="lx-seated lx-ic">
                 <svg
@@ -1102,7 +1102,7 @@ export default function Page() {
               </svg>
               <p>The next boat is the headline. Everything else comes second.</p>
             </div>
-          </Link>
+          </div>
         </div>
       </section>
       <section className="lx-ground price" style={{ paddingBottom: "120px" }}>
@@ -1209,15 +1209,15 @@ export default function Page() {
             </div>
             <div className="main" style={{ "--i": "0" } as React.CSSProperties}>
               <span className="m">Length</span>
-              <span className="lx-tbc">[TO CONFIRM]</span>
+              Agreed in writing before we start
             </div>
             <div className="" style={{ "--i": "1" } as React.CSSProperties}>
               <span className="m">Length</span>
-              <span className="lx-tbc">[TO CONFIRM]</span>
+              Month to month
             </div>
             <div className="" style={{ "--i": "2" } as React.CSSProperties}>
               <span className="m">Length</span>
-              <span className="lx-tbc">[TO CONFIRM]</span>
+              Report first, then agreed timeline
             </div>
             <div className="k">Price</div>
             <div className="main" style={{ "--i": "0" } as React.CSSProperties}>
@@ -1300,8 +1300,7 @@ export default function Page() {
               </summary>
               <div className="lx-answer">
                 You do, once the invoice for that stage is paid. The repository, hosting and domain sit in accounts
-                under your name from the first week, so there is nothing to hand over at the end.{" "}
-                <span className="lx-tbc">[TO CONFIRM]</span>
+                under your name from the first week, so there is nothing to hand over at the end.
               </div>
             </details>
             <details>
@@ -1345,8 +1344,7 @@ export default function Page() {
               </summary>
               <div className="lx-answer">
                 We are in Dhaka, UTC+6. Most of the work happens in writing: a shared board, a build you can open any
-                time, and one call a week at an hour that suits you. Guaranteed overlap hours:{" "}
-                <span className="lx-tbc">[TO CONFIRM]</span>
+                time, and one call a week at an hour that suits you.
               </div>
             </details>
             <details>
@@ -1389,9 +1387,8 @@ export default function Page() {
                 </svg>
               </summary>
               <div className="lx-answer">
-                We fix defects in what we built at no charge for an agreed period{" "}
-                <span className="lx-tbc">[TO CONFIRM]</span>. After that you can keep us on monthly, or take the
-                repository to any other team. It is documented for that.
+                We fix defects in what we built at no charge for 30 days. After that you can keep us on monthly, or take
+                the repository to any other team. It is documented for that.
               </div>
             </details>
           </div>

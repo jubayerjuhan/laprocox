@@ -20,18 +20,6 @@ export default function Page() {
               <dd>Dhaka, Bangladesh</dd>
             </div>
             <div>
-              <dt>Founded</dt>
-              <dd>
-                <span className="lx-tbc">[TO CONFIRM]</span>
-              </dd>
-            </div>
-            <div>
-              <dt>Team</dt>
-              <dd>
-                <span className="lx-tbc">[TO CONFIRM]</span>
-              </dd>
-            </div>
-            <div>
               <dt>Local time</dt>
               <dd>UTC+6</dd>
             </div>
@@ -205,8 +193,7 @@ export default function Page() {
               </svg>
               <span>
                 Office hours 09:00 to 18:00 local time, December, shown in UTC. Grey is overlap with Dhaka. New York has
-                none, so the weekly call is at 10:00 there and 21:00 here. Guaranteed overlap hours{" "}
-                <span className="lx-tbc">[TO CONFIRM]</span>
+                none, so the weekly call is at 10:00 there and 21:00 here.
               </span>
             </p>
           </div>
@@ -218,18 +205,12 @@ export default function Page() {
           <div className="g">
             <div className="lx-sheet">
               <span className="lx-seated">Scope and design</span>
-              <h3 className="heading-3">
-                Name <span className="lx-tbc">[TO CONFIRM]</span>
-              </h3>
               <p className="body-sm lx-2nd" style={{ marginTop: "8px" }}>
                 Writes the scope and draws every screen.
               </p>
             </div>
             <div className="lx-sheet">
               <span className="lx-seated">Engineering</span>
-              <h3 className="heading-3">
-                Name <span className="lx-tbc">[TO CONFIRM]</span>
-              </h3>
               <p className="body-sm lx-2nd" style={{ marginTop: "8px" }}>
                 Writes and tests the code you will own.
               </p>

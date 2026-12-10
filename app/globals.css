@@ -48,3 +48,11 @@
 .lx-footer .lx-ic {
   gap: 8px;
 }
+
+/* Case cards are not links until a case study page exists */
+.lx-case--static:hover h3 span {
+  text-decoration-color: transparent;
+}
+.lx-case--static:hover .lx-case__fig {
+  --edge-w: 1px;
+}

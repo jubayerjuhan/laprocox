@@ -1026,9 +1026,7 @@ export default function Page() {
                   >
                     <path d="M10 3.5V12M10 14.5V17" />
                   </svg>
-                  <span>
-                    You need a team inside your office every day <span className="lx-tbc">[TO CONFIRM]</span>
-                  </span>
+                  <span>You need a team inside your office every day</span>
                 </li>
                 <li className="lx-ic2">
                   <svg
